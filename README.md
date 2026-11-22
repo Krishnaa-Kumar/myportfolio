@@ -2,7 +2,7 @@
 
 > **Live Portfolio:** [https://krishnaa-kumar.github.io/myportfolio/](https://krishnaa-kumar.github.io/myportfolio/)
 
-A modern, high-performance personal portfolio website for **Krishna Kumar** — B.Tech Computer Science & Engineering (Cybersecurity) student at CGC College of Engineering, Landran (Mohali).
+A modern, high-performance personal portfolio website for **Krishna Kumar** — B.Tech Computer Science & Engineering (Cybersecurity) student at **Chandigarh Engineering College - CGC Landran (Autonomous)**.
 
 ---
 

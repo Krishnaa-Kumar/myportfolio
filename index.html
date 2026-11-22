@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Krishna Kumar | B.Tech CSE (Cybersecurity) & Developer</title>
-    <meta name="description" content="Portfolio of Krishna Kumar — B.Tech Computer Science Engineering (Cybersecurity) student at CGC Landran, building secure network tools, interactive academic portals, and modern web applications.">
-    <meta name="keywords" content="Krishna Kumar, Cybersecurity, Python, Web Developer, CalcVault, ChemVault, DDoS Detection, CGC Landran, Portfolio">
+    <meta name="description" content="Portfolio of Krishna Kumar — B.Tech Computer Science Engineering (Cybersecurity) student at Chandigarh Engineering College - CGC Landran (Autonomous), building secure network tools, interactive academic portals, and modern web applications.">
+    <meta name="keywords" content="Krishna Kumar, Cybersecurity, Python, Web Developer, CalcVault, ChemVault, DDoS Detection, Chandigarh Engineering College, CGC Landran, Autonomous, Portfolio">
     <meta name="author" content="Krishna Kumar">
 
     <!-- Open Graph Meta Tags -->
@@ -145,7 +145,7 @@
 
                         <div class="profile-card-details">
                             <h3 class="profile-name">Krishna Kumar</h3>
-                            <p class="profile-sub">B.Tech Cybersecurity @ CGC College of Engineering</p>
+                            <p class="profile-sub">B.Tech Cybersecurity @ Chandigarh Engineering College - CGC Landran (Autonomous)</p>
                             <div class="profile-tags">
                                 <span class="tag">Network Security</span>
                                 <span class="tag">Python</span>
@@ -170,7 +170,7 @@
                 <div class="about-narrative">
                     <h3 class="narrative-heading">Engineering solutions that are secure, reliable, and user-centric.</h3>
                     <p>
-                        I'm an undergraduate student pursuing <strong>B.Tech in Computer Science &amp; Engineering with a specialization in Cybersecurity</strong> at CGC College of Engineering, Landran (Mohali).
+                        I'm an undergraduate student pursuing <strong>B.Tech in Computer Science &amp; Engineering with a specialization in Cybersecurity</strong> at <strong>Chandigarh Engineering College - CGC Landran (Autonomous)</strong>.
                     </p>
                     <p>
                         My technical journey combines in-depth exploration of <strong>cybersecurity fundamentals</strong> (such as real-time network traffic analysis, socket programming, and denial-of-service detection) with <strong>practical full-stack web engineering</strong>.
@@ -360,6 +360,74 @@
 
         <!-- ================= PROJECTS ================= -->
         <section class="section-container" id="projects">
+    <div class="projects-grid" id="projectsGrid">
+        <!-- Project cards will be injected here by JavaScript -->
+    </div>
+    <script>
+    // Fetch repos, filter non-forks, and render project cards
+    fetch('https://api.github.com/users/Krishnaa-Kumar/repos?per_page=100')
+        .then(r => r.json())
+        .then(repos => {
+            const grid = document.getElementById('projectsGrid');
+            repos.filter(repo => !repo.fork).forEach(repo => {
+                const card = document.createElement('article');
+                card.className = 'project-card';
+                const inner = document.createElement('div');
+                inner.className = 'project-card-inner';
+                // Header with badge (optional)
+                const header = document.createElement('div');
+                header.className = 'project-header';
+                const badge = document.createElement('span');
+                badge.className = 'project-badge badge-tool';
+                badge.textContent = repo.language || 'Other';
+                header.appendChild(badge);
+                inner.appendChild(header);
+                // Title
+                const title = document.createElement('h3');
+                title.className = 'project-title';
+                title.textContent = repo.name;
+                inner.appendChild(title);
+                // Description
+                if (repo.description) {
+                    const desc = document.createElement('p');
+                    desc.className = 'project-description';
+                    desc.textContent = repo.description;
+                    inner.appendChild(desc);
+                }
+                // Tech stack (just language)
+                const tech = document.createElement('div');
+                tech.className = 'project-tech-stack';
+                const langTag = document.createElement('span');
+                langTag.className = 'tech-tag';
+                langTag.textContent = repo.language || 'N/A';
+                tech.appendChild(langTag);
+                inner.appendChild(tech);
+                // Actions
+                const actions = document.createElement('div');
+                actions.className = 'project-actions';
+                if (repo.homepage) {
+                    const live = document.createElement('a');
+                    live.href = repo.homepage;
+                    live.target = '_blank';
+                    live.rel = 'noopener noreferrer';
+                    live.className = 'btn btn-primary btn-sm';
+                    live.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> Live Demo ↗';
+                    actions.appendChild(live);
+                }
+                const src = document.createElement('a');
+                src.href = repo.html_url;
+                src.target = '_blank';
+                src.rel = 'noopener noreferrer';
+                src.className = 'btn btn-glass btn-sm';
+                src.textContent = 'Source Code';
+                actions.appendChild(src);
+                inner.appendChild(actions);
+                card.appendChild(inner);
+                grid.appendChild(card);
+            });
+        })
+        .catch(err => console.error('Failed to load repos', err));
+    </script>
             <div class="section-header">
                 <span class="section-tag">03 / SHOWCASE</span>
                 <h2 class="section-title">Original Projects</h2>
@@ -787,7 +855,7 @@
                     <div class="edu-badge">DEGREE PROGRAM</div>
                     <h3 class="edu-degree">Bachelor of Technology (B.Tech)</h3>
                     <h4 class="edu-field">Computer Science &amp; Engineering (Cybersecurity)</h4>
-                    <p class="edu-college">CGC College of Engineering, Landran (Mohali)</p>
+                    <p class="edu-college">Chandigarh Engineering College - CGC Landran (Autonomous)</p>
                     <p class="edu-affil">Affiliated with IKG Punjab Technical University (IKG-PTU)</p>
 
                     <div class="edu-focus-areas">
