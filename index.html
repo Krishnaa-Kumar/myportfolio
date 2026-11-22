@@ -3,405 +3,914 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishna Kumar | B.Tech CSE (Cybersecurity) & Developer</title>
+    <meta name="description" content="Portfolio of Krishna Kumar — B.Tech Computer Science Engineering (Cybersecurity) student at CGC Landran, building secure network tools, interactive academic portals, and modern web applications.">
+    <meta name="keywords" content="Krishna Kumar, Cybersecurity, Python, Web Developer, CalcVault, ChemVault, DDoS Detection, CGC Landran, Portfolio">
+    <meta name="author" content="Krishna Kumar">
 
-    <title>Krishna Kumar | CSE Student & Web Developer</title>
-    <meta name="description" content="Krishna Kumar - CSE student and web developer portfolio.">
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Krishna Kumar | B.Tech CSE (Cybersecurity) & Developer">
+    <meta property="og:description" content="Explore original cybersecurity tools, interactive study portals, and web projects created by Krishna Kumar.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://krishnaa-kumar.github.io/myportfolio/">
+
+    <!-- Stylesheets -->
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
+    <!-- Ambient Background Lighting -->
+    <div class="ambient-glow glow-1" aria-hidden="true"></div>
+    <div class="ambient-glow glow-2" aria-hidden="true"></div>
+    <div class="ambient-glow glow-3" aria-hidden="true"></div>
+
     <!-- ================= NAVBAR ================= -->
-    <header class="navbar">
-        <a href="#home" class="logo" aria-label="Krishna Kumar"><img class="logo-image" src="profile.jpg" alt="Krishna Kumar"></a>
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="brand" aria-label="Krishna Kumar Home">
+                <div class="brand-avatar">
+                    <img src="profile.jpg" alt="Krishna Kumar profile photo">
+                </div>
+                <div class="brand-text">
+                    <span class="brand-name">Krishna Kumar</span>
+                    <span class="brand-role">CSE • Cybersecurity</span>
+                </div>
+            </a>
 
-        <nav class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#certifications">Certifications</a>
-            <a href="#contact">Contact</a>
-        </nav>
+            <!-- Mobile Hamburger Toggle -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-        <a class="nav-cta" href="mailto:k.krish0015@gmail.com">Let's Talk</a>
+            <!-- Navigation Links -->
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="mailto:k.krish0015@gmail.com" class="nav-cta-mobile">Let's Talk</a>
+            </nav>
+
+            <a class="nav-cta" href="mailto:k.krish0015@gmail.com">
+                <span>Let's Talk</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+            </a>
+        </div>
     </header>
 
+    <!-- ================= MAIN CONTENT ================= -->
+    <main id="main-content">
 
-    <!-- ================= HERO ================= -->
-    <main>
-        <section class="hero" id="home">
+        <!-- ================= HERO ================= -->
+        <section class="hero-section" id="home">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="badge-pill">
+                        <span class="pulse-dot"></span>
+                        <span>B.TECH CSE (CYBERSECURITY) • DEVELOPER</span>
+                    </div>
 
-            <div class="hero-content">
-                <span class="eyebrow">CSE STUDENT • WEB DEVELOPER</span>
+                    <h1 class="hero-title">
+                        Building secure systems &amp;
+                        <span class="gradient-text">impactful web experiences.</span>
+                    </h1>
 
-                <h1>
-                    Hi, I'm
-                    <span>Krishna Kumar.</span>
-                </h1>
+                    <p class="hero-subtitle">
+                        Hi, I'm <strong>Krishna Kumar</strong>. I specialize in network traffic analysis, Python-based security tools, and interactive academic web portals. Focused on solving real-world challenges through clean engineering.
+                    </p>
 
-                <p class="hero-text">
-                    I build clean, responsive and user-friendly web experiences
-                    while continuously improving my programming and problem-solving skills.
-                </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Projects</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="7 7 17 7 17 17"></polyline>
+                            </svg>
+                        </a>
+                        <a href="#contact" class="btn btn-glass">
+                            <span>Get in Touch</span>
+                        </a>
+                    </div>
 
-                <div class="hero-actions">
-                    <a href="#projects" class="btn primary">View My Work</a>
-                    <a href="mailto:k.krish0015@gmail.com" class="btn outline">Contact Me</a>
+                    <div class="hero-socials">
+                        <span class="social-label">Connect:</span>
+                        <a href="https://github.com/Krishnaa-Kumar" target="_blank" rel="noopener noreferrer" class="social-chip" title="GitHub Profile">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                            </svg>
+                            <span>GitHub</span>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/krishnaa-kumar" target="_blank" rel="noopener noreferrer" class="social-chip" title="LinkedIn Profile">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                            <span>LinkedIn</span>
+                        </a>
+
+                        <a href="mailto:k.krish0015@gmail.com" class="social-chip" title="Direct Email">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <span>Email</span>
+                        </a>
+                    </div>
                 </div>
 
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/in/krishnaa-kumar"
-                       target="_blank" rel="noopener">LinkedIn ↗</a>
+                <div class="hero-visual">
+                    <div class="card-glow"></div>
+                    <div class="profile-card">
+                        <div class="card-status-bar">
+                            <span class="status-indicator">
+                                <i class="status-bullet"></i> Available for Opportunities
+                            </span>
+                            <span class="status-location">Punjab, India</span>
+                        </div>
 
-                    <a href="https://github.com/Krishnaa-Kumar"
-                       target="_blank" rel="noopener">GitHub ↗</a>
+                        <div class="profile-img-wrapper">
+                            <img src="profile.jpg" alt="Krishna Kumar" class="profile-img">
+                            <div class="img-overlay-gradient"></div>
+                        </div>
 
-                    <a href="mailto:k.krish0015@gmail.com">Email ↗</a>
-                </div>
-            </div>
-
-            <div class="hero-visual">
-                <div class="glow"></div>
-
-                <div class="portrait-card">
-                    <span class="status">
-                        <i></i> Open to opportunities
-                    </span>
-
-                    <img src="profile.jpg" alt="Krishna Kumar">
-
-                    <div class="portrait-info">
-                        <strong>Krishna Kumar</strong>
-                        <span>Computer Science Engineering</span>
+                        <div class="profile-card-details">
+                            <h3 class="profile-name">Krishna Kumar</h3>
+                            <p class="profile-sub">B.Tech Cybersecurity @ CGC College of Engineering</p>
+                            <div class="profile-tags">
+                                <span class="tag">Network Security</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">Web Apps</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
-
         </section>
 
 
         <!-- ================= ABOUT ================= -->
-        <section class="section" id="about">
-
-            <div class="section-heading">
-                <span>01 / ABOUT</span>
-                <h2>A little about me.</h2>
+        <section class="section-container" id="about">
+            <div class="section-header">
+                <span class="section-tag">01 / DISCOVERY</span>
+                <h2 class="section-title">About Me</h2>
+                <p class="section-desc">Practical problem solver at the intersection of cybersecurity &amp; software engineering.</p>
             </div>
 
             <div class="about-grid">
-
-                <div class="about-main">
-                    <h3>Turning ideas into practical projects.</h3>
-
+                <div class="about-narrative">
+                    <h3 class="narrative-heading">Engineering solutions that are secure, reliable, and user-centric.</h3>
                     <p>
-                        I'm a Computer Science Engineering student with a strong
-                        foundation in HTML and CSS, along with working knowledge
-                        of C and an interest in JavaScript.
+                        I'm an undergraduate student pursuing <strong>B.Tech in Computer Science &amp; Engineering with a specialization in Cybersecurity</strong> at CGC College of Engineering, Landran (Mohali).
+                    </p>
+                    <p>
+                        My technical journey combines in-depth exploration of <strong>cybersecurity fundamentals</strong> (such as real-time network traffic analysis, socket programming, and denial-of-service detection) with <strong>practical full-stack web engineering</strong>.
+                    </p>
+                    <p>
+                        Whether building custom static site generators with KaTeX for university exam revision portals or implementing responsive web applications, my philosophy is grounded in creating free, open, and high-quality digital experiences.
                     </p>
 
-                    <p>
-                        I enjoy creating web interfaces, experimenting with
-                        projects and learning technologies that help solve
-                        real-world problems.
-                    </p>
-
-                    <p>
-                        My approach is simple: learn, build, improve and repeat.
-                    </p>
-                </div>
-
-                <div class="about-stats">
-                    <div>
-                        <strong>14+</strong>
-                        <span>GitHub repositories</span>
-                    </div>
-
-                    <div>
-                        <strong>5+</strong>
-                        <span>Highlighted projects</span>
-                    </div>
-
-                    <div>
-                        <strong>100%</strong>
-                        <span>Learning mindset</span>
+                    <div class="about-keypoints">
+                        <div class="keypoint">
+                            <div class="keypoint-icon">🛡️</div>
+                            <div>
+                                <strong>Cybersecurity Mindset</strong>
+                                <span>Packet analysis, threat identification, and secure coding practices.</span>
+                            </div>
+                        </div>
+                        <div class="keypoint">
+                            <div class="keypoint-icon">⚡</div>
+                            <div>
+                                <strong>High Performance Web</strong>
+                                <span>Fast static architectures, zero-dependency scripting, and responsive UI.</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
+                <div class="about-stats-cards">
+                    <div class="stat-card">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">Original Repositories</span>
+                        <p class="stat-sub">Hand-crafted projects created from scratch on GitHub</p>
+                    </div>
+
+                    <div class="stat-card highlight-card">
+                        <span class="stat-number">2</span>
+                        <span class="stat-label">Live Academic Portals</span>
+                        <p class="stat-sub">CalcVault M-1 &amp; ChemVault deployed on Vercel</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Self-Driven Learning</span>
+                        <p class="stat-sub">Continuous exploration of security tools &amp; web standards</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span class="stat-number">IKG-PTU</span>
+                        <span class="stat-label">Curriculum Support</span>
+                        <p class="stat-sub">Author of comprehensive revision notes &amp; whiteboard solvers</p>
+                    </div>
+                </div>
             </div>
         </section>
 
 
         <!-- ================= SKILLS ================= -->
-        <section class="section dark-section" id="skills">
-
-            <div class="section-heading">
-                <span>02 / SKILLS</span>
-                <h2>Tools I work with.</h2>
+        <section class="section-container dark-wrapper" id="skills">
+            <div class="section-header">
+                <span class="section-tag">02 / TECHNICAL ARSENAL</span>
+                <h2 class="section-title">Skills &amp; Technologies</h2>
+                <p class="section-desc">Tools and technologies I use to build and secure software.</p>
             </div>
 
-            <div class="skills-grid">
+            <div class="skills-categories-grid">
+                <!-- Category 1 -->
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <div class="category-icon">🛡️</div>
+                        <h3>Cybersecurity &amp; Systems</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>
+                            <span class="skill-name">Network Packet Capture &amp; Analysis</span>
+                            <span class="skill-level">Intermediate</span>
+                        </li>
+                        <li>
+                            <span class="skill-name">DDoS Detection &amp; Rate Thresholding</span>
+                            <span class="skill-level">Applied</span>
+                        </li>
+                        <li>
+                            <span class="skill-name">IP Geolocation &amp; Reverse DNS</span>
+                            <span class="skill-level">Applied</span>
+                        </li>
+                        <li>
+                            <span class="skill-name">Linux &amp; Termux CLI Environments</span>
+                            <span class="skill-level">Proficient</span>
+                        </li>
+                        <li>
+                            <span class="skill-name">C Programming Fundamentals</span>
+                            <span class="skill-level">Academic</span>
+                        </li>
+                    </ul>
+                </div>
 
-                <article class="skill">
-                    <span class="skill-number">01</span>
-                    <h3>HTML5</h3>
-                    <p>Semantic, structured and accessible web pages.</p>
-                </article>
+                <!-- Category 2 -->
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <div class="category-icon">💻</div>
+                        <h3>Programming &amp; Scripting</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>
+                            <span class="skill-name">Python 3 (Sockets, Automation, Desktop UI)</span>
+                            <span class="skill-level">Proficient</span>
+                        </li>
+                        <li>
+                            <span class="skill-name">JavaScript (ES6+, DOM, Fetch API)</span>
+                            <span class="skill-level">Proficient</span>
+                        </li>
+                        <li>
+                            <span class="skill-name">HTML5 (Semantic &amp; Accessible Structure)</span>
+                            <span class="skill-level">Advanced</span>
+                        </li>
+                        <li>
+                            <span class="skill-name">CSS3 (Flexbox, Grid, Animations, Variables)</span>
+                            <span class="skill-level">Advanced</span>
+                        </li>
+                        <li>
+                            <span class="skill-name">JSON Data Modeling</span>
+                            <span class="skill-level">Proficient</span>
+                        </li>
+                    </ul>
+                </div>
 
-                <article class="skill">
-                    <span class="skill-number">02</span>
-                    <h3>CSS3</h3>
-                    <p>Responsive layouts, animations and modern UI design.</p>
-                </article>
+                <!-- Category 3 -->
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <div class="category-icon">🌐</div>
+                        <h3>Web Architecture &amp; UI</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>
+                            <span class="skill-name">Responsive Design (Mobile-First)</span>
+                            <span class="skill-level">Advanced</span>
+                        </li>
+                        <li>
+                            <span class="skill-name">Glassmorphism &amp; Modern Dark Themes</span>
+                            <span class="skill-level">Advanced</span>
+                        </li>
+                        <li>
+                            <span class="skill-name">Static Site Generation (SSG Scripts)</span>
+                            <span class="skill-level">Applied</span>
+                        </li>
+                        <li>
+                            <span class="skill-name">KaTeX Mathematical Typesetting</span>
+                            <span class="skill-level">Applied</span>
+                        </li>
+                        <li>
+                            <span class="skill-name">HTML5 Canvas 2D Game Rendering</span>
+                            <span class="skill-level">Applied</span>
+                        </li>
+                    </ul>
+                </div>
 
-                <article class="skill">
-                    <span class="skill-number">03</span>
-                    <h3>JavaScript</h3>
-                    <p>Growing knowledge of interactive web development.</p>
-                </article>
-
-                <article class="skill">
-                    <span class="skill-number">04</span>
-                    <h3>C Programming</h3>
-                    <p>Programming fundamentals and logical problem solving.</p>
-                </article>
-
-                <article class="skill">
-                    <span class="skill-number">05</span>
-                    <h3>Git & GitHub</h3>
-                    <p>Version control, repositories and project deployment.</p>
-                </article>
-
-                <article class="skill">
-                    <span class="skill-number">06</span>
-                    <h3>Responsive Design</h3>
-                    <p>Interfaces designed for desktop, tablet and mobile.</p>
-                </article>
-
+                <!-- Category 4 -->
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <div class="category-icon">⚙️</div>
+                        <h3>Tools, Hosting &amp; Workflow</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>
+                            <span class="skill-name">Git &amp; GitHub (Version Control)</span>
+                            <span class="skill-level">Proficient</span>
+                        </li>
+                        <li>
+                            <span class="skill-name">Vercel &amp; GitHub Pages Deployment</span>
+                            <span class="skill-level">Proficient</span>
+                        </li>
+                        <li>
+                            <span class="skill-name">VS Code &amp; GitHub Codespaces</span>
+                            <span class="skill-level">Proficient</span>
+                        </li>
+                        <li>
+                            <span class="skill-name">GitHub CLI (`gh`) Automation</span>
+                            <span class="skill-level">Proficient</span>
+                        </li>
+                        <li>
+                            <span class="skill-name">Print &amp; PDF Styling (`@media print`)</span>
+                            <span class="skill-level">Proficient</span>
+                        </li>
+                    </ul>
+                </div>
             </div>
         </section>
 
 
         <!-- ================= PROJECTS ================= -->
-        <section class="section" id="projects">
-
-            <div class="section-heading">
-                <span>03 / PROJECTS</span>
-                <h2>Things I've built.</h2>
+        <section class="section-container" id="projects">
+            <div class="section-header">
+                <span class="section-tag">03 / SHOWCASE</span>
+                <h2 class="section-title">Original Projects</h2>
+                <p class="section-desc">Projects engineered directly by me. Filter by domain to explore live web apps and source code.</p>
             </div>
 
-            <div class="projects-grid">
+            <!-- Category Filter Tabs -->
+            <div class="filter-controls" role="tablist" aria-label="Project category filters">
+                <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+                    <span>All Projects</span>
+                    <span class="filter-count">10</span>
+                </button>
+                <button class="filter-btn" data-filter="cybersecurity" role="tab" aria-selected="false">
+                    <span>Cybersecurity &amp; Python</span>
+                    <span class="filter-count">1</span>
+                </button>
+                <button class="filter-btn" data-filter="webapps" role="tab" aria-selected="false">
+                    <span>Web Portals &amp; Apps</span>
+                    <span class="filter-count">3</span>
+                </button>
+                <button class="filter-btn" data-filter="tools" role="tab" aria-selected="false">
+                    <span>UI Components &amp; Tools</span>
+                    <span class="filter-count">6</span>
+                </button>
+            </div>
 
-                <article class="project featured">
-                    <div class="project-top">
-                        <span>01</span>
-                        <a href="https://github.com/Krishnaa-Kumar/Portfolio"
-                           target="_blank" rel="noopener">GitHub ↗</a>
-                    </div>
+            <!-- Projects Grid -->
+            <div class="projects-grid" id="projectsGrid">
 
-                    <h3>Personal Portfolio</h3>
+                <!-- Project 1: DDOS Detection System -->
+                <article class="project-card featured" data-category="cybersecurity">
+                    <div class="project-card-inner">
+                        <div class="project-header">
+                            <span class="project-badge badge-cyber">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                                Python Desktop System
+                            </span>
+                            <span class="project-num">01</span>
+                        </div>
 
-                    <p>
-                        A personal portfolio website designed to showcase
-                        projects, skills and professional information.
-                    </p>
+                        <h3 class="project-title">DDoS Detection &amp; Traffic Telemetry System</h3>
 
-                    <div class="tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                    </div>
-                </article>
+                        <p class="project-description">
+                            A standalone Python network security monitor that captures live IP packets, computes traffic rates per protocol, flags suspicious source IPs exceeding customizable thresholds, and displays real-time security alerts with automated reverse DNS and geographic IP lookup telemetry.
+                        </p>
 
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">Python 3</span>
+                            <span class="tech-tag">Network Sockets</span>
+                            <span class="tech-tag">Packet Analysis</span>
+                            <span class="tech-tag">Threat Detection</span>
+                            <span class="tech-tag">Traffic Telemetry</span>
+                        </div>
 
-                <article class="project">
-                    <div class="project-top">
-                        <span>02</span>
-                        <a href="https://github.com/Krishnaa-Kumar/Amazon-Clone"
-                           target="_blank" rel="noopener">GitHub ↗</a>
-                    </div>
-
-                    <h3>Amazon Clone</h3>
-
-                    <p>
-                        An e-commerce style interface recreated using
-                        HTML and CSS with a focus on layout and styling.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                    </div>
-                </article>
-
-
-                <article class="project">
-                    <div class="project-top">
-                        <span>03</span>
-                        <a href="https://github.com/Krishnaa-Kumar/Arrow-Game"
-                           target="_blank" rel="noopener">GitHub ↗</a>
-                    </div>
-
-                    <h3>Arrow Game</h3>
-
-                    <p>
-                        A browser-based game project created as a practical
-                        web development project.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
+                        <div class="project-actions">
+                            <a href="https://github.com/Krishnaa-Kumar/DDOS_Detection_System" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                                </svg>
+                                <span>GitHub Repository ↗</span>
+                            </a>
+                        </div>
                     </div>
                 </article>
 
+                <!-- Project 2: CalcVault M-1 -->
+                <article class="project-card featured" data-category="webapps">
+                    <div class="project-card-inner">
+                        <div class="project-header">
+                            <span class="project-badge badge-live">
+                                <span class="live-dot"></span> Live on Vercel
+                            </span>
+                            <span class="project-num">02</span>
+                        </div>
 
-                <article class="project">
-                    <div class="project-top">
-                        <span>04</span>
-                        <a href="https://github.com/Krishnaa-Kumar/password-shower"
-                           target="_blank" rel="noopener">GitHub ↗</a>
-                    </div>
+                        <h3 class="project-title">CalcVault M-1 | Engineering Mathematics-I Portal</h3>
 
-                    <h3>Password Shower</h3>
+                        <p class="project-description">
+                            Full-fledged educational study portal designed for IKG-PTU (BTAM101-18) syllabus. Built with modular JSON databases and a custom Python SSG generator. Features 5 comprehensive units, KaTeX mathematical proofs, interactive whiteboard solver, solved exam bank, and global Ctrl+K search modal.
+                        </p>
 
-                    <p>
-                        A lightweight password visibility utility with
-                        a simple and focused interface.
-                    </p>
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">KaTeX</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Python SSG</span>
+                            <span class="tech-tag">Vercel</span>
+                        </div>
 
-                    <div class="tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-                </article>
-
-
-                <article class="project">
-                    <div class="project-top">
-                        <span>05</span>
-                        <a href="https://github.com/Krishnaa-Kumar/Proposal-Code"
-                           target="_blank" rel="noopener">GitHub ↗</a>
-                    </div>
-
-                    <h3>Proposal Code</h3>
-
-                    <p>
-                        A creative web project demonstrating interactive
-                        presentation and front-end styling.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
+                        <div class="project-actions">
+                            <a href="https://engineeringmathematics1revision.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                <span>Live Webpage ↗</span>
+                            </a>
+                            <a href="https://github.com/Krishnaa-Kumar/Engineering_Mathematics_I_Revision" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                                <span>Source Code</span>
+                            </a>
+                        </div>
                     </div>
                 </article>
 
+                <!-- Project 3: ChemVault -->
+                <article class="project-card featured" data-category="webapps">
+                    <div class="project-card-inner">
+                        <div class="project-header">
+                            <span class="project-badge badge-live">
+                                <span class="live-dot"></span> Live on Vercel
+                            </span>
+                            <span class="project-num">03</span>
+                        </div>
 
-                <article class="project">
-                    <div class="project-top">
-                        <span>06</span>
-                        <a href="https://github.com/Krishnaa-Kumar/Metamorphism-Login"
-                           target="_blank" rel="noopener">GitHub ↗</a>
+                        <h3 class="project-title">ChemVault | Engineering Chemistry Revision Portal</h3>
+
+                        <p class="project-description">
+                            Interactive academic platform for engineering chemistry covering 6 syllabus units. Integrates formula and constant cheat sheets, printable derivations with dedicated print media queries, university exam pattern questions, and instant topic navigation.
+                        </p>
+
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">Modern CSS3</span>
+                            <span class="tech-tag">Vanilla JavaScript</span>
+                            <span class="tech-tag">Python Build Script</span>
+                            <span class="tech-tag">Vercel</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a href="https://engineering-chemistry-revision.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                <span>Live Webpage ↗</span>
+                            </a>
+                            <a href="https://github.com/Krishnaa-Kumar/Engineering_Chemistry_Revision" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                                <span>Source Code</span>
+                            </a>
+                        </div>
                     </div>
+                </article>
 
-                    <h3>Metamorphism Login</h3>
+                <!-- Project 4: Amazon Clone -->
+                <article class="project-card featured" data-category="webapps">
+                    <div class="project-card-inner">
+                        <div class="project-header">
+                            <span class="project-badge badge-live">
+                                <span class="live-dot"></span> GitHub Pages
+                            </span>
+                            <span class="project-num">04</span>
+                        </div>
 
-                    <p>
-                        A modern login interface focused on visual design,
-                        spacing and responsive presentation.
-                    </p>
+                        <h3 class="project-title">Amazon Homepage UI Clone</h3>
 
-                    <div class="tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
+                        <p class="project-description">
+                            Pixel-accurate responsive recreation of Amazon's complex e-commerce homepage layout. Rebuilds multi-tiered navigation bars, full-width promotion carousel banners, dynamic multi-column product grids, and localized footer sections.
+                        </p>
+
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS Grid &amp; Flexbox</span>
+                            <span class="tech-tag">Responsive Layouts</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a href="https://krishnaa-kumar.github.io/Amazon-Clone/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                <span>Live Webpage ↗</span>
+                            </a>
+                            <a href="https://github.com/Krishnaa-Kumar/Amazon-Clone" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                                <span>Source Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 5: Password Shower -->
+                <article class="project-card" data-category="tools">
+                    <div class="project-card-inner">
+                        <div class="project-header">
+                            <span class="project-badge badge-tool">Live Tool</span>
+                            <span class="project-num">05</span>
+                        </div>
+
+                        <h3 class="project-title">Password Shower Utility</h3>
+
+                        <p class="project-description">
+                            Interactive front-end security utility enabling smooth visibility toggling, input masking verification, and ergonomic UX feedback for password fields.
+                        </p>
+
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a href="https://krishnaa-kumar.github.io/password-shower/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                <span>Live Webpage ↗</span>
+                            </a>
+                            <a href="https://github.com/Krishnaa-Kumar/password-shower" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                                <span>Source Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 6: Arrow Arcade Game -->
+                <article class="project-card" data-category="tools">
+                    <div class="project-card-inner">
+                        <div class="project-header">
+                            <span class="project-badge badge-tool">Canvas Game</span>
+                            <span class="project-num">06</span>
+                        </div>
+
+                        <h3 class="project-title">Arrow Target Arcade Game</h3>
+
+                        <p class="project-description">
+                            Browser-based interactive arcade game built with HTML5 Canvas and vanilla JavaScript. Features dynamic trajectory physics, collision detection loops, and responsive score counter mechanics.
+                        </p>
+
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">HTML5 Canvas</span>
+                            <span class="tech-tag">JavaScript Physics</span>
+                            <span class="tech-tag">Animation Loops</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a href="https://krishnaa-kumar.github.io/Arrow-Game/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                <span>Live Webpage ↗</span>
+                            </a>
+                            <a href="https://github.com/Krishnaa-Kumar/Arrow-Game" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                                <span>Source Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 7: Metamorphism Login -->
+                <article class="project-card" data-category="tools">
+                    <div class="project-card-inner">
+                        <div class="project-header">
+                            <span class="project-badge badge-tool">Glassmorphism UI</span>
+                            <span class="project-num">07</span>
+                        </div>
+
+                        <h3 class="project-title">Metamorphism Login Screen</h3>
+
+                        <p class="project-description">
+                            Futuristic authentication interface demonstrating modern frosted-glass backdrop filters, subtle neon border reflections, and accessible form styling.
+                        </p>
+
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS Glassmorphism</span>
+                            <span class="tech-tag">UI/UX Design</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a href="https://krishnaa-kumar.github.io/Metamorphism-Login/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                <span>Live Webpage ↗</span>
+                            </a>
+                            <a href="https://github.com/Krishnaa-Kumar/Metamorphism-Login" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                                <span>Source Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 8: Mini Profile Card -->
+                <article class="project-card" data-category="tools">
+                    <div class="project-card-inner">
+                        <div class="project-header">
+                            <span class="project-badge badge-tool">UI Component</span>
+                            <span class="project-num">08</span>
+                        </div>
+
+                        <h3 class="project-title">Mini Profile Card Component</h3>
+
+                        <p class="project-description">
+                            A compact, responsive digital card component with integrated social links, avatar styling, and smooth hover elevation states.
+                        </p>
+
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">Modern CSS</span>
+                            <span class="tech-tag">Card UI</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a href="https://krishnaa-kumar.github.io/mini_profile_card/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                <span>Live Webpage ↗</span>
+                            </a>
+                            <a href="https://github.com/Krishnaa-Kumar/mini_profile_card" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                                <span>Source Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 9: Interactive Proposal -->
+                <article class="project-card" data-category="tools">
+                    <div class="project-card-inner">
+                        <div class="project-header">
+                            <span class="project-badge badge-tool">Interactive Experience</span>
+                            <span class="project-num">09</span>
+                        </div>
+
+                        <h3 class="project-title">Interactive Proposal Experience</h3>
+
+                        <p class="project-description">
+                            Creative front-end presentation featuring dynamic CSS keyframe animations, audio feedback triggers, and smooth layout changes.
+                        </p>
+
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS Keyframes</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a href="https://krishnaa-kumar.github.io/Proposal-Code/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                <span>Live Webpage ↗</span>
+                            </a>
+                            <a href="https://github.com/Krishnaa-Kumar/Proposal-Code" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                                <span>Source Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 10: Daily Routine Tracker -->
+                <article class="project-card" data-category="tools">
+                    <div class="project-card-inner">
+                        <div class="project-header">
+                            <span class="project-badge badge-tool">Productivity App</span>
+                            <span class="project-num">10</span>
+                        </div>
+
+                        <h3 class="project-title">Daily Routine Schedule Tracker</h3>
+
+                        <p class="project-description">
+                            Clean timetable and daily habit tracker web app highlighting clear visual hierarchy, accessible contrast, and mobile usability.
+                        </p>
+
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">Semantic HTML</span>
+                            <span class="tech-tag">CSS Layout</span>
+                            <span class="tech-tag">Productivity UI</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a href="https://krishnaa-kumar.github.io/My-Daily-Routine/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                <span>Live Webpage ↗</span>
+                            </a>
+                            <a href="https://github.com/Krishnaa-Kumar/My-Daily-Routine" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                                <span>Source Code</span>
+                            </a>
+                        </div>
                     </div>
                 </article>
 
             </div>
 
-            <div class="center-action">
-                <a class="btn outline"
-                   href="https://github.com/Krishnaa-Kumar"
-                   target="_blank" rel="noopener">
-                    Explore All GitHub Projects ↗
+            <!-- Footer Action to GitHub -->
+            <div class="center-cta">
+                <a class="btn btn-glass btn-wide" href="https://github.com/Krishnaa-Kumar" target="_blank" rel="noopener noreferrer">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                    <span>View All Original Repositories on GitHub ↗</span>
                 </a>
             </div>
         </section>
 
 
-        <!-- ================= CERTIFICATIONS ================= -->
-        <section class="section dark-section" id="certifications">
-
-            <div class="section-heading">
-                <span>04 / CERTIFICATIONS</span>
-                <h2>Learning beyond the classroom.</h2>
+        <!-- ================= EDUCATION & CREDENTIALS ================= -->
+        <section class="section-container dark-wrapper" id="education">
+            <div class="section-header">
+                <span class="section-tag">04 / BACKGROUND</span>
+                <h2 class="section-title">Education &amp; Credentials</h2>
+                <p class="section-desc">Academic foundation and verified professional credentials.</p>
             </div>
 
-            <div class="certification-note">
-                <h3>Certifications & achievements</h3>
-                <p>
-                    This section is ready for the certifications listed on
-                    your LinkedIn profile. Your LinkedIn page could not be
-                    reliably fetched publicly, so I have intentionally not
-                    invented certification names or dates.
-                </p>
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="edu-badge">DEGREE PROGRAM</div>
+                    <h3 class="edu-degree">Bachelor of Technology (B.Tech)</h3>
+                    <h4 class="edu-field">Computer Science &amp; Engineering (Cybersecurity)</h4>
+                    <p class="edu-college">CGC College of Engineering, Landran (Mohali)</p>
+                    <p class="edu-affil">Affiliated with IKG Punjab Technical University (IKG-PTU)</p>
 
-                <a href="https://www.linkedin.com/in/krishnaa-kumar"
-                   target="_blank" rel="noopener"
-                   class="btn outline">
-                    View Certifications on LinkedIn ↗
-                </a>
+                    <div class="edu-focus-areas">
+                        <strong>Key Focus Areas:</strong>
+                        <div class="focus-tags">
+                            <span>Network Security</span>
+                            <span>Cryptography Fundamentals</span>
+                            <span>Data Structures &amp; Algorithms</span>
+                            <span>Operating Systems</span>
+                            <span>Object-Oriented Programming</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="credentials-card">
+                    <div class="edu-badge">PROFESSIONAL PROFILE</div>
+                    <h3 class="edu-degree">Certifications &amp; Achievements</h3>
+                    <p class="credentials-text">
+                        Actively engaged in technical certifications, cybersecurity problem-solving, and continuous hands-on project delivery. Detailed credential records and course verifications are maintained on LinkedIn.
+                    </p>
+
+                    <div class="credentials-badges">
+                        <div class="cred-chip">
+                            <span class="cred-icon">📜</span>
+                            <div>
+                                <strong>Technical Certifications</strong>
+                                <span>Verified coursework &amp; skill assessments</span>
+                            </div>
+                        </div>
+                        <div class="cred-chip">
+                            <span class="cred-icon">🚀</span>
+                            <div>
+                                <strong>Open Source Academic Contribution</strong>
+                                <span>Author of CalcVault &amp; ChemVault portals</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://www.linkedin.com/in/krishnaa-kumar" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                        <span>View Verified Credentials on LinkedIn ↗</span>
+                    </a>
+                </div>
             </div>
-
         </section>
 
 
         <!-- ================= CONTACT ================= -->
-        <section class="contact-section" id="contact">
+        <section class="section-container" id="contact">
+            <div class="contact-card">
+                <span class="section-tag">05 / GET IN TOUCH</span>
+                <h2 class="contact-title">Let's build something <span class="gradient-text">secure &amp; impactful.</span></h2>
+                <p class="contact-subtitle">
+                    I am open to internship opportunities, cybersecurity collaborations, and software development projects. Feel free to reach out anytime.
+                </p>
 
-            <span class="eyebrow">05 / CONTACT</span>
+                <div class="contact-actions-grid">
+                    <a href="mailto:k.krish0015@gmail.com" class="contact-action-item">
+                        <div class="contact-item-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div class="contact-item-text">
+                            <span class="contact-type">Email Address</span>
+                            <span class="contact-val">k.krish0015@gmail.com</span>
+                        </div>
+                        <span class="contact-arrow">↗</span>
+                    </a>
 
-            <h2>Let's build something<br><span>useful together.</span></h2>
+                    <a href="https://www.linkedin.com/in/krishnaa-kumar" target="_blank" rel="noopener noreferrer" class="contact-action-item">
+                        <div class="contact-item-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-item-text">
+                            <span class="contact-type">LinkedIn Network</span>
+                            <span class="contact-val">linkedin.com/in/krishnaa-kumar</span>
+                        </div>
+                        <span class="contact-arrow">↗</span>
+                    </a>
 
-            <p>
-                Whether it's a project, collaboration or simply a conversation,
-                you can reach me through the links below.
-            </p>
-
-            <div class="contact-actions">
-                <a href="mailto:k.krish0015@gmail.com" class="btn primary">
-                    k.krish0015@gmail.com
-                </a>
-
-                <a href="https://www.linkedin.com/in/krishnaa-kumar"
-                   target="_blank" rel="noopener"
-                   class="btn outline">
-                    LinkedIn ↗
-                </a>
-
-                <a href="https://github.com/Krishnaa-Kumar"
-                   target="_blank" rel="noopener"
-                   class="btn outline">
-                    GitHub ↗
-                </a>
+                    <a href="https://github.com/Krishnaa-Kumar" target="_blank" rel="noopener noreferrer" class="contact-action-item">
+                        <div class="contact-item-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-item-text">
+                            <span class="contact-type">GitHub Profile</span>
+                            <span class="contact-val">github.com/Krishnaa-Kumar</span>
+                        </div>
+                        <span class="contact-arrow">↗</span>
+                    </a>
+                </div>
             </div>
-
         </section>
 
     </main>
 
-
     <!-- ================= FOOTER ================= -->
-    <footer>
-        <div>
-            <strong>Krishna Kumar</strong>
-            <span>CSE Student • Web Developer</span>
-        </div>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <span class="footer-name">Krishna Kumar</span>
+                <span class="footer-tagline">B.Tech CSE (Cybersecurity) • Software &amp; Web Developer</span>
+            </div>
 
-        <p>© 2026 Krishna Kumar. Built with HTML & CSS.</p>
+            <div class="footer-copyright">
+                <p>&copy; 2026 Krishna Kumar. Designed &amp; Developed with semantic HTML, CSS &amp; JavaScript.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Back to top ↑</a>
+            </div>
+        </div>
     </footer>
 
+    <!-- Scripts -->
+    <script src="script.js"></script>
 </body>
 </html>
